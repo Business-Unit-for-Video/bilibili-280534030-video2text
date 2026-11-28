@@ -1,0 +1,5 @@
+bvid: BV1M91MzMEH4
+title: BV1M91MzMEH4
+url: https://www.bilibili.com/video/BV1M91MzMEH4
+time: 2026-11-28 20:06:24
+error: CalledProcessError(1, ['yt-dlp', '--cookies', 'cookies.txt', '--no-playlist', '-f', 'ba/bestaudio', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/BV1M91MzMEH4.%(ext)s', 'https://www.bilibili.com/video/BV1M91MzMEH4'])
