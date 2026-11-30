@@ -1,0 +1,5 @@
+bvid: BV1az1SzfE2w
+title: BV1az1SzfE2w
+url: https://www.bilibili.com/video/BV1az1SzfE2w
+time: 2026-11-30 08:26:56
+error: CalledProcessError(1, ['yt-dlp', '--cookies', 'cookies.txt', '--no-playlist', '-f', 'ba/bestaudio', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/BV1az1SzfE2w.%(ext)s', 'https://www.bilibili.com/video/BV1az1SzfE2w'])
