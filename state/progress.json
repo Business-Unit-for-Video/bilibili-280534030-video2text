@@ -1,9 +1,12 @@
 {
-  "status": "finished",
-  "note": "all items completed",
+  "status": "done_one",
+  "note": "one video processed, more pending",
   "space_url": "https://space.bilibili.com/280534030/video",
-  "queue_total": 579,
-  "queue_index": 544,
-  "updated_at": 1796178939,
-  "updated_at_readable": "2026-12-02 02:35:39"
+  "queue_total": 589,
+  "queue_index": 580,
+  "updated_at": 1797148840,
+  "updated_at_readable": "2026-12-13 08:00:40",
+  "current_bvid": "BV16DkezsEex",
+  "current_title": "BV16DkezsEex",
+  "current_url": "https://www.bilibili.com/video/BV16DkezsEex"
 }
