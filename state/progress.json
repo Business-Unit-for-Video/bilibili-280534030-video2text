@@ -1,12 +1,12 @@
 {
-  "status": "finished",
-  "note": "one video processed, no more pending",
+  "status": "finished_with_errors",
+  "note": "RuntimeError('transcription produced no text')",
   "space_url": "https://space.bilibili.com/280534030/video",
-  "queue_total": 594,
-  "queue_index": 594,
-  "updated_at": 1797452370,
-  "updated_at_readable": "2026-12-16 20:19:30",
-  "current_bvid": "BV1GLmSzAEUr",
-  "current_title": "BV1GLmSzAEUr",
-  "current_url": "https://www.bilibili.com/video/BV1GLmSzAEUr"
+  "queue_total": 595,
+  "queue_index": 595,
+  "updated_at": 1797500903,
+  "updated_at_readable": "2026-12-17 09:48:23",
+  "current_bvid": "BV1ANmdzPE7k",
+  "current_title": "BV1ANmdzPE7k",
+  "current_url": "https://www.bilibili.com/video/BV1ANmdzPE7k"
 }

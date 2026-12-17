@@ -1,0 +1,5 @@
+bvid: BV1ANmdzPE7k
+title: BV1ANmdzPE7k
+url: https://www.bilibili.com/video/BV1ANmdzPE7k
+time: 2026-12-17 09:48:23
+error: RuntimeError('transcription produced no text')
