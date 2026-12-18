@@ -1,9 +1,12 @@
 {
-  "status": "finished",
-  "note": "all items completed",
+  "status": "done_one",
+  "note": "one video processed, more pending",
   "space_url": "https://space.bilibili.com/280534030/video",
-  "queue_total": 596,
-  "queue_index": 560,
-  "updated_at": 1797586487,
-  "updated_at_readable": "2026-12-18 09:34:47"
+  "queue_total": 598,
+  "queue_index": 597,
+  "updated_at": 1797612554,
+  "updated_at_readable": "2026-12-18 16:49:14",
+  "current_bvid": "BV1KGUizDEEN",
+  "current_title": "BV1KGUizDEEN",
+  "current_url": "https://www.bilibili.com/video/BV1KGUizDEEN"
 }
