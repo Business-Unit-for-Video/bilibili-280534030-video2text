@@ -1,9 +1,12 @@
 {
   "status": "finished",
-  "note": "all items completed",
+  "note": "one video processed, no more pending",
   "space_url": "https://space.bilibili.com/280534030/video",
-  "queue_total": 610,
-  "queue_index": 574,
-  "updated_at": 1798714387,
-  "updated_at_readable": "2026-12-31 10:53:07"
+  "queue_total": 611,
+  "queue_index": 611,
+  "updated_at": 1798742777,
+  "updated_at_readable": "2026-12-31 18:46:17",
+  "current_bvid": "BV1Q72uzyER3",
+  "current_title": "BV1Q72uzyER3",
+  "current_url": "https://www.bilibili.com/video/BV1Q72uzyER3"
 }
