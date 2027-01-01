@@ -1,0 +1,5 @@
+bvid: BV1yV2YzvExE
+title: BV1yV2YzvExE
+url: https://www.bilibili.com/video/BV1yV2YzvExE
+time: 2027-01-01 11:03:40
+error: TypeError("open() got an unexpected keyword argument 'metadata_errors'")
