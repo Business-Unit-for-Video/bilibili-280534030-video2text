@@ -1,9 +1,12 @@
 {
-  "status": "finished",
-  "note": "all items completed",
+  "status": "finished_with_errors",
+  "note": "TypeError(\"open() got an unexpected keyword argument 'metadata_errors'\")",
   "space_url": "https://space.bilibili.com/280534030/video",
-  "queue_total": 614,
-  "queue_index": 575,
-  "updated_at": 1798850585,
-  "updated_at_readable": "2027-01-02 00:43:05"
+  "queue_total": 615,
+  "queue_index": 615,
+  "updated_at": 1798885300,
+  "updated_at_readable": "2027-01-02 10:21:40",
+  "current_bvid": "BV1Co2YzKE1N",
+  "current_title": "BV1Co2YzKE1N",
+  "current_url": "https://www.bilibili.com/video/BV1Co2YzKE1N"
 }
